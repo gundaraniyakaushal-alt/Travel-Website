@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer | About</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #f8f9fa;
+        }
+
+        nav {
+            background: #1a252f;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #f39c12;
+        }
+
+        .sub-hero {
+            background: #34495e;
+            color: #fff;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin-top: 45px;
+            margin-left: 150px;
+            /* margin: auto; */
+            background-color: aliceblue;
+            border: 1px solid grey;
+            border-radius: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        footer {
+            background: #1a252f;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <header class="sub-hero about-hero">
+        <h1>About Us</h1>
+    </header>
+
+    <section>
+        <p>Travel Explorer is your trusted companion to discover the world’s most inspiring destinations. We aim to help
+            you explore, learn, and create lasting memories.</p>
+        <h3>Mission</h3>
+        <p>To inspire people to embrace new cultures and experiences through travel.</p>
+        <h3>Vision</h3>
+        <p>To become the most reliable and innovative travel guide worldwide.</p>
+        <h3>Why Choose Us</h3>
+        <p>We provide curated travel insights, recommendations, and beautiful experiences with passion.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Travel Explorer | All Rights Reserved.</p>
+    </footer>
+</body>
+
+</html>
